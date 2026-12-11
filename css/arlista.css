@@ -1,0 +1,53 @@
+/* Árlista */
+
+/* ---------- fejléc: két tömb, hűvös alap ---------- */
+.arf{background:var(--hus);padding:calc(var(--nav) + clamp(2.5rem,7vh,5rem)) 0 clamp(2.5rem,5vh,3.5rem)}
+.arf__in{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);row-gap:clamp(2.2rem,5vh,3.5rem);align-items:end}
+.arf__bal{grid-column:1/span 7}
+.arf__cim{font-size:clamp(3.4rem,9vw,9rem);font-weight:300;letter-spacing:-.035em;line-height:1;margin:0 0 1.4rem -.04em}
+.arf__lead{font-family:var(--serif);font-size:clamp(1.2rem,1.6vw,1.5rem);line-height:1.42;max-width:32ch;margin:0}
+.arf__jobb{grid-column:9/span 4;background:var(--parazs);color:var(--meleg);padding:clamp(1.4rem,2.6vw,2.2rem);border-radius:var(--r)}
+.arf__tel-cim{margin:0 0 .5rem;font-weight:500;color:var(--pir-vil)}
+.arf__tel{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,2.9vw,2.8rem);line-height:1.1;color:var(--feher);text-decoration:none;white-space:nowrap;margin-bottom:.6rem}
+.arf__tel:hover{color:var(--pir-vil)}
+.arf__jobb .kicsi{color:#D9C2B4;margin:0}
+.arf__ugro{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.6rem}
+.arf__ugro a{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border:1.5px solid rgba(27,32,35,.35);border-radius:999px;text-decoration:none;font-weight:500;transition:background-color .3s ease,color .3s ease,border-color .3s ease}
+.arf__ugro a:hover{background:var(--bazalt);color:var(--feher);border-color:var(--bazalt)}
+@media (max-width:820px){.arf__bal,.arf__jobb{grid-column:1/-1}}
+
+/* ---------- maga a lista: melegedő csoportok ---------- */
+.ar{padding-top:clamp(1rem,3vw,2rem);padding-bottom:clamp(4rem,8vw,7rem)}
+.ar__csop{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);padding:clamp(2.2rem,4vw,3.4rem) clamp(1.2rem,3vw,2.6rem);border-radius:var(--r);margin-top:clamp(.8rem,1.4vw,1.2rem);scroll-margin-top:calc(var(--nav) + 1rem)}
+.ar__csop:nth-child(1){background:var(--hus-2)}
+.ar__csop:nth-child(2){background:#DFDCD6}
+.ar__csop:nth-child(3){background:var(--langyos)}
+.ar__csop:nth-child(4){background:var(--meleg)}
+.ar__csop:nth-child(5){background:var(--meleg-2)}
+.ar__fej{grid-column:1/span 4}
+.ar__cim{font-size:clamp(1.9rem,3vw,2.8rem);font-weight:400;line-height:1.08;margin-bottom:.6rem}
+.ar__al{margin:0;color:var(--bazalt-2)}
+.ar__tel{margin:1.1rem 0 0;font-size:1rem}
+.ar__tel a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;white-space:nowrap;text-decoration:underline;text-decoration-color:var(--pir);text-decoration-thickness:1.5px;text-underline-offset:.25em}
+.ar__lista{grid-column:5/span 8;list-style:none;margin:0;padding:0}
+.ar__lista li{display:grid;grid-template-columns:1fr auto auto;gap:1.4rem;align-items:baseline;padding:.85rem 0;border-bottom:1px solid rgba(27,32,35,.2)}
+.ar__lista li:last-child{border-bottom:0}
+.ar__nev{font-family:var(--serif);font-size:clamp(1.12rem,1.4vw,1.3rem)}
+.ar__ido{color:var(--bazalt-2);font-size:.95rem}
+.ar__ar{font-weight:500;white-space:nowrap}
+@media (max-width:820px){
+  .ar__fej,.ar__lista{grid-column:1/-1}
+  .ar__fej{margin-bottom:1rem}
+  .ar__lista li{grid-template-columns:1fr auto;gap:.8rem}
+  .ar__ido{grid-column:1;grid-row:2}
+}
+
+/* ---------- zárás ---------- */
+.arzaro{background:var(--meleg);color:var(--bazalt);padding:clamp(4rem,8vw,6.5rem) 0 clamp(2.5rem,4vw,3.5rem)}
+/* a zárás és a lábléc egy sötét tömb: a lábléc ne nyisson új, üres sávot */
+.p-ar .lab{padding-top:clamp(2.5rem,4vw,3.5rem)}
+.arzaro__in{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);align-items:end;row-gap:1.2rem}
+.arzaro h2{grid-column:1/span 6;color:var(--bazalt)}
+.arzaro p{grid-column:8/span 5;margin:0}
+.arzaro .link{color:var(--pir)}
+@media (max-width:820px){.arzaro h2,.arzaro p{grid-column:1/-1}}

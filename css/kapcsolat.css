@@ -1,0 +1,31 @@
+/* Időpontkérés */
+.kf{background:linear-gradient(180deg,var(--hus) 0,var(--hus) 40%,var(--langyos) 100%);padding:calc(var(--nav) + clamp(2rem,6vh,4.5rem)) 0 clamp(4rem,8vw,7rem);min-height:100svh}
+.kf__in{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);row-gap:3rem;align-items:start}
+.kf__bal{grid-column:1/span 5;position:sticky;top:calc(var(--stick,var(--nav)) + 1.5rem)}
+.kf__cim{font-size:clamp(2.9rem,6.2vw,6.4rem);font-weight:300;letter-spacing:-.03em;line-height:1;margin:0 0 1.3rem -.03em}
+.kf__lead{font-family:var(--serif);font-size:clamp(1.15rem,1.45vw,1.38rem);line-height:1.45;max-width:30ch;margin:0 0 2.4rem}
+.kf__hiv{background:var(--parazs);color:var(--meleg);border-radius:var(--r);padding:clamp(1.4rem,2.6vw,2.2rem)}
+.kf__hiv-cim{margin:0 0 .4rem;font-weight:500;color:var(--pir-vil)}
+.kf__tel{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(2rem,3.2vw,3rem);line-height:1.1;color:var(--feher);text-decoration:none;white-space:nowrap;margin-bottom:1.2rem}
+.kf__tel:hover{color:var(--pir-vil)}
+.kf__adat{margin:0}
+.kf__adat div{display:grid;grid-template-columns:8.5rem 1fr;gap:1rem;padding:.6rem 0;border-top:1px solid rgba(243,222,208,.22)}
+.kf__adat dt{color:#D9C2B4}
+.kf__adat dd{margin:0}
+.kf__adat a{color:var(--feher);text-decoration:underline;text-underline-offset:.22em;overflow-wrap:anywhere;display:inline-flex;align-items:center;min-height:44px}
+.urlap{grid-column:7/span 6;background:var(--feher);border-radius:var(--r);padding:clamp(1.5rem,3vw,2.8rem);box-shadow:0 30px 60px -40px rgba(27,32,35,.4);scroll-margin-top:calc(var(--nav) + 1rem)}
+.urlap__cim{font-size:clamp(1.6rem,2.3vw,2.2rem);font-weight:400;margin-bottom:1.6rem}
+.urlap__racs{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.2rem}
+.mezo--szeles{grid-column:1/-1}
+.urlap__adat{margin:1.2rem 0 1.4rem}
+.urlap__adat a{text-decoration:underline;display:inline-flex;align-items:center;min-height:44px}
+.urlap__uzi{margin:1.2rem 0 0;padding:1rem 1.1rem;background:var(--meleg);border-radius:var(--r);font-size:1.02rem}
+.urlap__uzi:focus{outline:2px solid var(--pir);outline-offset:2px}
+@media (max-width:900px){
+  .kf__bal,.urlap{grid-column:1/-1}
+  .kf__bal{position:static}
+  .urlap__racs{grid-template-columns:1fr}
+  .kf__adat div{grid-template-columns:1fr;gap:.1rem}
+  .kf__adat a{overflow-wrap:normal}
+}
+.csapda{display:none}
